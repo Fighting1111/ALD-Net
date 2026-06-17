@@ -1,0 +1,36 @@
+# Checkpoints & models
+checkpoints/
+*.pt
+*.pth
+
+# Data
+data/
+*.npy
+
+# Results & outputs
+results/
+test_output/
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# LaTeX aux
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.bbl
+paper/*.blg
